@@ -1,13 +1,9 @@
-## New: synced lyrics
-YouTube Music on PC only shows plain lyrics. Turn on **Synced lyrics** (Themes & extensions → Extensions, under "Built in") and the Lyrics tab:
+## New: native builds for Windows on ARM
+Optimusic now has installers built for **ARM64 Windows PCs** (Snapdragon laptops, Surface Pro X and other ARM devices). Until now, those PCs ran the x64 version through emulation, which is slower and uses more battery; the ARM64 version runs natively.
 
-- **highlights the line being sung** and scrolls along with the song (scroll yourself and it waits a few seconds before following again)
-- **jumps to any line you click**
-- keeps YouTube Music's own lyrics, in bigger, easier-to-read text, for songs that don't have timed lyrics
+**Already using Optimusic on an ARM PC?** Download `Optimusic-Windows-ARM64-Setup.exe` below and install it over your current copy. You only need to do this once: the x64 version updates itself to newer x64 versions, and from then on the ARM64 version updates itself the same way.
 
-Timed lyrics come from [LRCLIB](https://lrclib.net), a free, open lyrics database. It's **off by default**, because it sends the song's title, artist and length to lrclib.net. The lookup is done by the app itself: YouTube Music's page can only ask for lyrics while the switch is on, and can't turn it on.
-
-Also in this release: everything from v0.4.3 (taskbar controls on Windows and the security hardening).
+Nothing else has changed since v0.4.4 (synced lyrics).
 
 ## Downloads
 | Platform | File |
@@ -20,7 +16,7 @@ Also in this release: everything from v0.4.3 (taskbar controls on Windows and th
 
 The same files are also here with the version in their names. Files ending in `.sig`, `.tar.gz` and `latest.json` are for the updater; you don't need them.
 
-Already on v0.3.0 or later? With updates set to Notify me, **Update to v0.4.4** appears in your tray menu.
+Already on v0.3.0 or later? With updates set to Notify me, **Update to v0.4.5** appears in your tray menu.
 
 The installers aren't code-signed yet: on Windows, SmartScreen may warn the first time (More info → Run anyway); on macOS, open System Settings → Privacy & Security and click Open Anyway.
 
