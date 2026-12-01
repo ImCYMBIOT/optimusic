@@ -13,6 +13,7 @@ Also in this release: everything from v0.4.3 (taskbar controls on Windows and th
 | Platform | File |
 |---|---|
 | Windows | `Optimusic-Windows-Setup.exe` (recommended, no admin needed) or `Optimusic-Windows.msi` |
+| Windows on ARM | `Optimusic-Windows-ARM64-Setup.exe` or `Optimusic-Windows-ARM64.msi`, for Snapdragon laptops and other ARM64 PCs |
 | macOS *(untested)* | `Optimusic-macOS.dmg`, for Apple silicon and Intel |
 | Ubuntu / Debian | `Optimusic-Linux.deb`: `sudo apt install ./Optimusic-Linux.deb` |
 | Other Linux | `Optimusic-Linux.AppImage`: `chmod +x` it and run |
