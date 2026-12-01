@@ -19,7 +19,7 @@ tunes the webview to use much less memory.
 
 | Platform | Download |
 |---|---|
-| **Windows** 10 / 11 | [**Installer (.exe)**](https://github.com/ImCYMBIOT/optimusic/releases/latest/download/Optimusic-Windows-Setup.exe) · [MSI](https://github.com/ImCYMBIOT/optimusic/releases/latest/download/Optimusic-Windows.msi)<br>ARM64 (Snapdragon, Surface Pro X): [Installer (.exe)](https://github.com/ImCYMBIOT/optimusic/releases/latest/download/Optimusic-Windows-ARM64-Setup.exe) · [MSI](https://github.com/ImCYMBIOT/optimusic/releases/latest/download/Optimusic-Windows-ARM64.msi) |
+| **Windows** 10 / 11 | [**Installer (.exe)**](https://github.com/ImCYMBIOT/optimusic/releases/latest/download/Optimusic-Windows-Setup.exe) · [MSI](https://github.com/ImCYMBIOT/optimusic/releases/latest/download/Optimusic-Windows.msi)<br>ARM64 (Snapdragon, Surface Pro X) *(untested)*: [Installer (.exe)](https://github.com/ImCYMBIOT/optimusic/releases/latest/download/Optimusic-Windows-ARM64-Setup.exe) · [MSI](https://github.com/ImCYMBIOT/optimusic/releases/latest/download/Optimusic-Windows-ARM64.msi) |
 | **Linux** | [**.deb** (Ubuntu / Debian)](https://github.com/ImCYMBIOT/optimusic/releases/latest/download/Optimusic-Linux.deb) · [**AppImage** (any distro)](https://github.com/ImCYMBIOT/optimusic/releases/latest/download/Optimusic-Linux.AppImage) |
 | **macOS** 10.15+ *(untested)* | [**.dmg** (Apple silicon + Intel)](https://github.com/ImCYMBIOT/optimusic/releases/latest/download/Optimusic-macOS.dmg) |
 
@@ -87,7 +87,8 @@ Your numbers will vary with your PC, your library and what's on screen.
 - [**Optimusic-Windows.msi**](https://github.com/ImCYMBIOT/optimusic/releases/latest/download/Optimusic-Windows.msi): standard MSI installer
 - **Windows on ARM** (Snapdragon laptops, Surface Pro X and other ARM64 PCs): [**Optimusic-Windows-ARM64-Setup.exe**](https://github.com/ImCYMBIOT/optimusic/releases/latest/download/Optimusic-Windows-ARM64-Setup.exe)
   or [**Optimusic-Windows-ARM64.msi**](https://github.com/ImCYMBIOT/optimusic/releases/latest/download/Optimusic-Windows-ARM64.msi). These run natively; the x64 installers
-  also work on ARM, but through emulation, which is slower and uses more battery.
+  also work on ARM, but through emulation, which is slower and uses more battery. The ARM64 builds haven't
+  been tried on a real ARM PC yet; if you have one, please [report how it goes](https://github.com/ImCYMBIOT/optimusic/issues/11).
 
 WebView2 is built into Windows 10 and 11; the installer downloads it if it's missing. The
 installers aren't code-signed yet, so SmartScreen may warn the first time (More info → Run anyway).
