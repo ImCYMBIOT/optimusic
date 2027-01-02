@@ -8,7 +8,7 @@
 | [`loop-section.js`](extensions/loop-section.js) | Repeats part of a song | **Alt+A** start, **Alt+B** end, **Alt+C** stop |
 | [`trashbin.js`](extensions/trashbin.js) | Skips songs and artists you never want to hear | **Alt+X** bin the song, **Alt+Shift+X** the artist, **Alt+T** see and restore |
 | [`sleep-timer.js`](extensions/sleep-timer.js) | Fades out and pauses after 15–60 minutes or at the end of the song | **Alt+S** steps through the choices |
-| [`music-cat.js`](extensions/music-cat.js) | A cat that bobs while music plays and naps when it's paused | Click it to the beat to set its tempo |
+| [`music-cat.js`](extensions/music-cat.js) | A white cat that vibes while music plays and naps when it's paused | Click it to the beat to set its tempo. Right-click to use your own GIF (such as the vibing cat meme), **Shift**+right-click to go back |
 | [`volume-scroll.js`](extensions/volume-scroll.js) | Changes the volume with the mouse wheel over the player bar | |
 
 On a Mac, **Alt** is **Option**. The first three and the cat are inspired by popular
