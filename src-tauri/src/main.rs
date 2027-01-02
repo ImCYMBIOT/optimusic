@@ -25,6 +25,13 @@ use tauri_plugin_opener::OpenerExt;
 const YTM_URL: &str = "https://music.youtube.com/";
 const BRIDGE_JS: &str = include_str!("bridge.js");
 
+/// WKWebView's default user agent leaves out the "Version/… Safari/…" part, and YouTube Music
+/// answers that with "not optimised for your browser" (#18). It is the same engine as Safari,
+/// so say so. 17.6 is the last Safari for macOS 12; the OS version is frozen in real Safari too.
+#[cfg(target_os = "macos")]
+const SAFARI_USER_AGENT: &str = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) \
+    AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15";
+
 /// WebView2 flags. Nearly all of the app's memory is WebView2 (browser, GPU, renderer and
 /// utility processes), so this is where the savings are. The first group is wry's defaults,
 /// which we must repeat because passing any args replaces them. `OPTIMUSIC_BROWSER_ARGS`
@@ -329,7 +336,11 @@ fn main() {
                     false
                 }
             });
-            // Optional override if Google ever rejects the webview's default user agent.
+            #[cfg(target_os = "macos")]
+            {
+                builder = builder.user_agent(SAFARI_USER_AGENT);
+            }
+            // Optional override if Google ever rejects the default user agent.
             if let Ok(ua) = std::env::var("OPTIMUSIC_USER_AGENT") {
                 builder = builder.user_agent(&ua);
             }
