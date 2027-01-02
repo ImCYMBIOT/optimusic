@@ -1,0 +1,30 @@
+name: Extension or theme
+description: Share one you made, or suggest one you'd like to see
+title: "[Extension] "
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is this?
+      options:
+        - I made an extension or theme
+        - I have an idea for one
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: What does it do?
+      description: A screenshot helps. If it exists for Spicetify, link to it.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the code
+      description: If you made one. It has to be public and readable (not minified), with a license.
+  - type: textarea
+    id: access
+    attributes:
+      label: Does it contact any other website or store anything?
+      description: If you made one. Say which site, and what it sends.

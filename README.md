@@ -170,8 +170,13 @@ the file becomes its description.
   Turning an extension off takes effect once YouTube Music reloads; the window offers a
   **Reload now** button.
 
-The [`examples/`](examples) folder has a sample of each: `rounded-art.css` and `volume-scroll.js`
-(scroll the mouse wheel over the player bar to change the volume).
+### Ready-made extensions, and sharing yours
+The [`examples/`](examples) folder has extensions to download: a **full-screen player**, **A–B loop**,
+**trashbin** (skip songs and artists you never want to hear), **sleep timer**, **music cat** and
+**volume scroll**, plus a sample theme, `rounded-art.css`.
+
+Want another one? The [extension guide](examples/README.md) shows how to make one in a few lines and
+how to share it, or [suggest an idea](https://github.com/ImCYMBIOT/optimusic/issues/new?template=extension.yml).
 
 The folders are in Optimusic's settings folder:
 - Windows: `%APPDATA%\io.github.imcymbiot.optimusic\`
